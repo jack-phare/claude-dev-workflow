@@ -39,9 +39,9 @@ A structured development workflow plugin for Claude Code with interview-driven s
                     └──────────┘     └──────────────┘
 ```
 
-## Skills (Commands)
+## Commands
 
-| Skill | Description |
+| Command | Description |
 |-------|-------------|
 | `/interview` | Interactive interview to create well-scoped tickets |
 | `/research-codebase` | Deep-dive investigation with parallel agents |
@@ -90,7 +90,7 @@ thoughts/
 
 ## Status Progression
 
-| Status | Description | Skill |
+| Status | Description | Command |
 |--------|-------------|-------|
 | **Triage** | New ticket for initial review | - |
 | **Spec Needed** | Problem & solution outline needed | `/interview` |
