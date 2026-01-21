@@ -67,6 +67,7 @@ Specialized sub-agents for parallel investigation:
 | `thoughts-analyzer` | Extract insights from research docs |
 | `thoughts-locator` | Find relevant documents |
 | `web-search-researcher` | Web research with citations |
+| `python-simplifier` | Simplify Python code with clean patterns, async batching, retry logic |
 
 ## Directory Structure
 
