@@ -1,0 +1,28 @@
+{
+  "name": "dev-workflow",
+  "version": "1.0.0",
+  "description": "Structured development workflow with interview-driven specs, research, planning, implementation, and validation. Includes specialized agents for codebase analysis and documentation discovery.",
+  "author": {
+    "name": "Jack Phare",
+    "email": "jack@phare.dev",
+    "url": "https://github.com/jack-phare"
+  },
+  "homepage": "https://github.com/jack-phare/claude-dev-workflow",
+  "repository": "https://github.com/jack-phare/claude-dev-workflow",
+  "license": "MIT",
+  "keywords": [
+    "workflow",
+    "planning",
+    "implementation",
+    "validation",
+    "interview",
+    "research",
+    "agents",
+    "codebase-analysis",
+    "documentation",
+    "git",
+    "pull-requests",
+    "python",
+    "development"
+  ]
+}

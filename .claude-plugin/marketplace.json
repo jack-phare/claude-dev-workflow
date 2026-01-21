@@ -1,0 +1,13 @@
+{
+  "name": "claude-dev-workflow",
+  "owner": {
+    "name": "jack-phare",
+    "email": "jack@phare.dev"
+  },
+  "plugins": [
+    {
+      "name": "dev-workflow",
+      "source": "./plugins/dev-workflow"
+    }
+  ]
+}
