@@ -1,6 +1,7 @@
 ---
 name: create-handoff
 description: Create handoff document for session continuity
+model: sonnet
 ---
 
 # Create Handoff

@@ -1,6 +1,7 @@
 ---
 name: resume-handoff
 description: Resume work from a handoff document
+model: sonnet
 ---
 
 # Resume Handoff

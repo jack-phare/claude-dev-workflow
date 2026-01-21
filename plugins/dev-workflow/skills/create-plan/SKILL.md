@@ -1,6 +1,7 @@
 ---
 name: create-plan
 description: Create detailed implementation plans through interactive research
+model: opus
 ---
 
 # Create Implementation Plan

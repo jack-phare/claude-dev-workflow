@@ -1,6 +1,7 @@
 ---
 name: implement-plan
 description: Implement technical plans from thoughts/plans with verification
+model: opus
 ---
 
 # Implement Plan

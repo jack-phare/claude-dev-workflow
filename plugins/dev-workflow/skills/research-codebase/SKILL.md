@@ -1,6 +1,7 @@
 ---
 name: research-codebase
 description: Research codebase questions using parallel agents
+model: opus
 ---
 
 # Research Codebase

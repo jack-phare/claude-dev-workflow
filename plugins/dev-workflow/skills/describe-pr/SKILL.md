@@ -1,6 +1,7 @@
 ---
 name: describe-pr
 description: Generate comprehensive PR descriptions
+model: sonnet
 ---
 
 # Generate PR Description

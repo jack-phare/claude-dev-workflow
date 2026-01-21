@@ -1,6 +1,7 @@
 ---
 name: commit
 description: Create atomic git commits with user approval
+model: sonnet
 ---
 
 # Commit Changes

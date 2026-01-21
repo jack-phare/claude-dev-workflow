@@ -1,6 +1,7 @@
 ---
 name: debug
 description: Systematic debugging without editing files
+model: opus
 ---
 
 # Debug

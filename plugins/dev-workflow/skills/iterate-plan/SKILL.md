@@ -1,6 +1,7 @@
 ---
 name: iterate-plan
 description: Update and refine existing implementation plans
+model: opus
 ---
 
 # Iterate Implementation Plan

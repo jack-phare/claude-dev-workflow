@@ -1,6 +1,7 @@
 ---
 name: interview
 description: Interactive interview to create well-scoped tickets before planning
+model: opus
 ---
 
 # Interview
